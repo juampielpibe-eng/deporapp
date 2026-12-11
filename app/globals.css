@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-naranja: 184 230 46;
+  --c-marino: 255 255 255;
+  --c-superficie: 255 255 255;
+  --c-panel: 242 242 240;
+  --c-celeste: 228 228 224;
+  --c-tinta: 10 10 10;
+  --c-suave: 82 82 82;
+  --c-error: 185 28 28;
+  --c-ok: 22 101 52;
+  --c-aviso: 254 242 242;
+  color-scheme: light;
+}
+
+.dark {
+  --c-marino: 11 11 10;
+  --c-superficie: 28 28 26;
+  --c-panel: 31 31 29;
+  --c-celeste: 58 58 53;
+  --c-tinta: 244 244 241;
+  --c-suave: 168 168 160;
+  --c-error: 248 113 113;
+  --c-ok: 74 222 128;
+  --c-aviso: 43 36 24;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
